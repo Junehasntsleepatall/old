@@ -1,22 +1,27 @@
-<div align="center">
+<<div align="center">
 
-<img src="./about-me.svg" alt="Welcome to My Page - About Me Card" width="100%" />
+# 🌸 WELCOME TO MY PAGE! 🌸
 
-<br/><br/>
+---
 
-![GAMES & HOBBIES](https://img.shields.io/badge/GAMES_%26_HOBBIES-853246?style=for-the-badge&labelColor=853246&color=00B87C)
+## 🌿 ABOUT ME! :
+
+im almost a graduate student. I still have to sit my exam to get my certificate. i dont get on all the time cause im busy with my daily studies or chorse i have to do to help my mother. Other then pony town i also play other game such as cookie run kingdom, roblox, and etc. My hobby is drawing and doing cosplay for up coming event. When im cosplaying i dont post anything about it cause im quiet introvert when it comes to social media. well thats all about me!
+
+---
+
+## ✨ EXTRA :
+
+**THANK YOUUU FOR VISITING MY PAGE** means alot to me  
+visit my **ata-page** too!  
+*i might start a tiktok acc soon ill update if i made one*
 
 <br/>
 
 ![Pony Town](https://img.shields.io/badge/Pony_Town-00B87C?style=for-the-badge&logo=gamepad&logoColor=white)
 ![Cookie Run Kingdom](https://img.shields.io/badge/Cookie_Run:_Kingdom-7AC943?style=for-the-badge&logo=cookie&logoColor=2B181E)
 ![Roblox](https://img.shields.io/badge/Roblox-853246?style=for-the-badge&logo=roblox&logoColor=white)
-![Drawing](https://img.shields.io/badge/Drawing-00B87C?style=for-the-badge&logo=ibispaint&logoColor=white)
-![Cosplay](https://img.shields.io/badge/Cosplay-7AC943?style=for-the-badge&logo=sparkles&logoColor=2B181E)
-
-<br/><br/>
-
-![EXTRA & LINKS](https://img.shields.io/badge/EXTRA_%26_LINKS-853246?style=for-the-badge&labelColor=853246&color=7AC943)
+![Drawing & Cosplay](https://img.shields.io/badge/Drawing_%26_Cosplay-00B87C?style=for-the-badge&logo=sparkles&logoColor=white)
 
 <br/>
 
