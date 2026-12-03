@@ -1,4 +1,3 @@
-# Hello!
 <div align="center">
 
 <!-- Header Banner -->
@@ -39,6 +38,10 @@
 <!-- GitHub Stats Card styled in Maroon, Emerald & Gold -->
 <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&bg_color=853246&title_color=00B87C&text_color=E3CE3B&icon_color=00B87C&border_color=DE8C99&border_radius=15" alt="GitHub Stats" />
 
+<!-- Footer Wave -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=853246&height=120&section=footer&text=THANK%20YOUUU%20FOR%20VISITING%20MY%20PAGE!&fontSize=20&fontColor=E3CE3B&fontAlignY=65" width="100%" />
+
+</div>
 <!-- Footer Wave -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=853246&height=120&section=footer&text=THANK%20YOUUU%20FOR%20VISITING%20MY%20PAGE!&fontSize=20&fontColor=E3CE3B&fontAlignY=65" width="100%" />
 
