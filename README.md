@@ -1,20 +1,34 @@
 <div align="center">
 
-![ABOUT ME!](https://img.shields.io/badge/ABOUT_ME!_%3A-00B87C?style=for-the-badge)
+<!-- Custom Card with WELCOME TO MY PAGE!, ABOUT ME! :, and EXTRA : -->
+<img src="./about-me.svg" alt="Welcome to My Page - About Me Card" width="100%" />
 
-> im almost a graduate student. I still have to sit my exam to get my certificate. i dont get on all the time cause im busy with my daily studies or chorse i have to do to help my mother. Other then pony town i also play other game such as cookie run kingdom, roblox, and etc. My hobby is drawing and doing cosplay for up coming event. When im cosplaying i dont post anything about it cause im quiet introvert when it comes to social media. well thats all about me!
+<br/><br/>
 
----
+<!-- Games & Hobbies -->
+<img src="https://img.shields.io/badge/GAMES_%26_HOBBIES-853246?style=for-the-badge&labelColor=853246&color=00B87C" />
 
-![EXTRA :](https://img.shields.io/badge/EXTRA_%3A-E3CE3B?style=for-the-badge)
+<br/>
 
-✨ **THANK YOUUU FOR VISITING MY PAGE** means alot to me ✨  
-🌸 visit my **ata-page** too!  
-🎵 *i might start a tiktok acc soon ill update if i made one*
+![Pony Town](https://img.shields.io/badge/Pony_Town-00B87C?style=for-the-badge&logo=gamepad&logoColor=white)
+![Cookie Run Kingdom](https://img.shields.io/badge/Cookie_Run:_Kingdom-7AC943?style=for-the-badge&logo=cookie&logoColor=2B181E)
+![Roblox](https://img.shields.io/badge/Roblox-853246?style=for-the-badge&logo=roblox&logoColor=white)
+![Drawing](https://img.shields.io/badge/Drawing-00B87C?style=for-the-badge&logo=ibispaint&logoColor=white)
+![Cosplay](https://img.shields.io/badge/Cosplay-7AC943?style=for-the-badge&logo=sparkles&logoColor=2B181E)
 
-</div>
-</div>
-<!-- Footer Wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=853246&height=120&section=footer&text=THANK%20YOUUU%20FOR%20VISITING%20MY%20PAGE!&fontSize=20&fontColor=E3CE3B&fontAlignY=65" width="100%" />
+<br/><br/>
+
+<!-- Extra & Links -->
+<img src="https://img.shields.io/badge/EXTRA_%26_LINKS-853246?style=for-the-badge&labelColor=853246&color=7AC943" />
+
+<br/>
+
+[![Ata Page](https://img.shields.io/badge/Visit_My_Ata--Page-7AC943?style=for-the-badge&logo=linktree&logoColor=2B181E)](https://YOUR_ATA_LINK)
+![TikTok](https://img.shields.io/badge/TikTok-Coming_Soon!-853246?style=for-the-badge&logo=tiktok&logoColor=7AC943)
+
+<br/>
+
+<!-- GitHub Stats -->
+<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&bg_color=853246&title_color=00B87C&text_color=7AC943&icon_color=00B87C&border_color=DE8C99&border_radius=15" alt="GitHub Stats" />
 
 </div>
